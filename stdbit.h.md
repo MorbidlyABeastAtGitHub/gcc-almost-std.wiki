@@ -32,7 +32,7 @@ bool freadbit(char foofile[], unsigned long index)
   Example: if foofile[] is set to "/path/to/file" and the index is 7:
   Preexisting contents of /path/to/file:  00101110
   Indexing of /path/to/file:              01234567
-	                                             ^
+	                                         ^
   Then the return value will be false
   !! IMPORTANT !!: ALL VALUES RETRIVED FROM /path/to/file FILE WILL BE READ FROM LEFT TO RIGHT
   So, in the example above, index 7 is the most significant bit (128)
